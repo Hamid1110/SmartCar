@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; --brand-50: 239 246 255; --brand-100: 219 234 254; --brand-500: 59 130 246; --brand-600: 37 99 235; --brand-700: 29 78 216; }
+html, body { background: #f6f7f9; color: #0f172a; -webkit-font-smoothing: antialiased; }
+.sidebar-scroll::-webkit-scrollbar { width: 6px; }
+.sidebar-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,.08); border-radius: 6px; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.recharts-cartesian-axis-tick-value { font-size: 11px; fill: #64748b; }
+.recharts-tooltip-wrapper { outline: none; }
+@media print {
+  aside, header, .no-print { display: none !important; }
+  main { padding: 0 !important; }
+  body, html { background: #fff; }
+}

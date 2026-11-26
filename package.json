@@ -1,0 +1,16 @@
+{
+  "name": "smart-car-showroom-mis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Car Showroom Management System — enterprise ERP (Bunyyad)",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n api,web -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix client run build && npm --prefix server start",
+    "reset-db": "npm --prefix server run reset-db"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
