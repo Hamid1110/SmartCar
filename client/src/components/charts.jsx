@@ -35,7 +35,7 @@ export function Bars({ data, x, series, height = 280, isMoney, horizontal, stack
           : <><XAxis dataKey={x} tickLine={false} axisLine={false} interval={0} angle={tilt ? -25 : 0} textAnchor={tilt ? 'end' : 'middle'} height={tilt ? 70 : 30} /><YAxis tickLine={false} axisLine={false} tickFormatter={isMoney ? axisMoney : undefined} width={isMoney ? 48 : 36} /></>}
         <Tooltip {...tip} formatter={isMoney ? money : undefined} cursor={{ fill: '#f1f5f9' }} />
         {series.length > 1 && <Legend iconType="circle" iconSize={8} wrapperStyle={{ fontSize: 12 }} />}
-        {series.map((s, i) => <Bar key={s.key} dataKey={s.key} name={s.label} stackId={stacked ? 'a' : undefined} fill={s.color || PALETTE[i]} radius={stacked ? 0 : horizontal ? [0, 4, 4, 0] : [4, 4, 0, 0]} maxBarSize={38}
+        {series.map((s, i) => <Bar key={s.key} isAnimationActive={false} dataKey={s.key} name={s.label} stackId={stacked ? 'a' : undefined} fill={s.color || PALETTE[i]} radius={stacked ? 0 : horizontal ? [0, 4, 4, 0] : [4, 4, 0, 0]} maxBarSize={38}
           onClick={onClick ? (d) => onClick(d) : undefined} style={onClick ? { cursor: 'pointer' } : undefined} />)}
       </BarChart>
     </ResponsiveContainer>
