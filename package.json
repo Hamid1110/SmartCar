@@ -4,7 +4,7 @@
   "private": true,
   "description": "Smart Car Showroom Management System — enterprise ERP (Bunyyad)",
   "scripts": {
-    "setup": "npm --prefix server install && npm --prefix client install",
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
     "dev": "concurrently -n api,web -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
     "build": "npm --prefix client run build",
     "start": "npm --prefix client run build && npm --prefix server start",
